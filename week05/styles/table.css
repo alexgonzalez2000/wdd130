@@ -1,0 +1,22 @@
+table {
+    border-collapse: collapse;
+    border: 3px solid grey;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+}
+
+th, td {
+    border: 1px solid grey;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+thead tr, tfoot tr {
+    background-color: black;
+    color: white;
+    font-weight: 700;
+}
+
+.row_2, .row_4 {
+    background-color: lightgrey;
+}
