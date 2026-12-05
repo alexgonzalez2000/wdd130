@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Sir Raftalot</title>
+    <meta name="description" content="This is our contact page. Here you can find all the necessary information
+    to contact us for questions and appointments, as well as a map to find us.">
+    <meta name="author" content="Alex Gonzalez">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/sir_raftalot_logo.jpg" alt="A logo of a Rafting Company Logo titled Sir Raftalot.">
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul> 
+        </nav>
+    </header>
+
+    <main>
+        <div class="contactinfo">
+            <h1>Sir Raftalot</h1>
+            <h2>Interstate 80, Mile 440</h2>
+            <h2>Emigration Canyon, Utah</h2>
+            <h2>+1 801 555-8197</h2>
+            <h2 class="email">info@raftalot.com</h2>
+        </div>
+
+        <div class="contact-layout">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d10166.082024176258!2d-111.71970443205976!3d40.75335230204754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sar!4v1796417762909!5m2!1sen!2sar" width=auto height=auto allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+            <form>
+                <div>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Placeholder" required>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Placeholder" required>
+                </div>
+
+                <fieldset>
+                    <legend>Message Purpose</legend>
+                    <div>
+                    <input type="radio" id="general" name="purpose" value="general">
+                    <label for="general">General Inquiry</label>
+                    </div>
+                    <div>
+                    <input type="radio" id="reservation" name="purpose" value="reservation">
+                    <label for="reservation">Reservation Question</label>
+                    </div>
+                    <div>
+                    <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                    <label for="suggestion">Website Suggestion</label>
+                    </div>
+                </fieldset>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Type here" rows="4" required></textarea>
+                </div>
+
+                <div class="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Please Subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
+        </div>
+
+        <div class="staff">
+            <section class="employees">
+                <h2>We Are Here to Serve You</h2>
+                <figure>
+                    <img src="images/employee_1.jpg" alt="A young woman with a polkadot blouse.">
+                    <figcaption>Joanne Griffin, Logistics</figcaption>
+                </figure>
+                <figure>                
+                    <img src="images/manager.jpg" alt="A woman in a professional white blouse.">
+                    <figcaption>Riley Cheng, Manager</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee_2.jpg" alt="A woman with glasses and a black sweater.">
+                    <figcaption>Missy Perkins, Sales</figcaption>
+                </figure>
+            </section>
+        </div>    
+    </main>
+
+    <footer>
+        <p>© 2026 | Sir Raftalot | Alex Gonzalez</p>
+        
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+            <img src="images/facebook.svg" alt="Facebook">
+            </a>
+
+            <a href="https://linkedin.com">
+            <img src="images/linkedin.svg" alt="LinkedIn">
+            </a>
+
+            <a href="https://instagram.com">
+            <img src="images/instagram.svg" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
+
+-<!--Welcome! This is a project developed by BYU student Alex Gonzalez, for the WDD130 Course: Fundamentals of Web Development, of the
+BYU-Pathway Bachelor's Degree in Web Development.-->
